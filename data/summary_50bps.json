@@ -1,0 +1,47 @@
+[
+  {
+    "market": "binary_lmsr_N2",
+    "n_outcomes": 2,
+    "alpha": 1442.6950408889634,
+    "lp_bound_\u03b1\u00b7ln(N)": 1000.0,
+    "lp_pnl_mean": -91.73324397550607,
+    "lp_pnl_std": 289.64877170425166,
+    "lp_pnl_p05": -324.5278303759727,
+    "lp_pnl_p95": 391.55213174137475,
+    "fees_mean": 8.966365758245988,
+    "subsidy_mean": 100.69960973375208,
+    "subsidy_frac_of_bound": 0.10069960973375208,
+    "informed_capture_frac": 0.4978763799247415,
+    "lp_win_rate": 0.29333333333333333
+  },
+  {
+    "market": "bucketed_lmsr_N21",
+    "n_outcomes": 21,
+    "alpha": 328.4587387530511,
+    "lp_bound_\u03b1\u00b7ln(N)": 1000.0,
+    "lp_pnl_mean": -93.6046065151903,
+    "lp_pnl_std": 194.67557356771806,
+    "lp_pnl_p05": -271.2770481863271,
+    "lp_pnl_p95": 277.2548713356825,
+    "fees_mean": 8.999954360370078,
+    "subsidy_mean": 102.60456087556035,
+    "subsidy_frac_of_bound": 0.10260456087556036,
+    "informed_capture_frac": 0.5050623368763564,
+    "lp_win_rate": 0.24
+  },
+  {
+    "market": "bucketed_lmsr_N201",
+    "n_outcomes": 201,
+    "alpha": 188.56166434639036,
+    "lp_bound_\u03b1\u00b7ln(N)": 1000.0,
+    "lp_pnl_mean": -266.8595594260034,
+    "lp_pnl_std": 171.77035287889098,
+    "lp_pnl_p05": -406.42321490951656,
+    "lp_pnl_p95": 62.67195990193116,
+    "fees_mean": 8.99783054907635,
+    "subsidy_mean": 275.85738997507974,
+    "subsidy_frac_of_bound": 0.27585738997507975,
+    "informed_capture_frac": 0.500759630017238,
+    "lp_win_rate": 0.06
+  }
+]

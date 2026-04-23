@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Generated artifacts — regenerate locally by running the scripts
+figures/
+*.pdf
+
+# Article drafts — not part of the simulation codebase
+article.md
+x-article.md
+seed.md
